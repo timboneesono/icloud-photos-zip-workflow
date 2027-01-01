@@ -11,7 +11,7 @@ It works with any browser, and with any zip that contains only photos and videos
 
 ## Install
 
-1. Download `iCloud-Photos-Zip-Workflow.ps1` to your Downloads folder. Have a read of it first: it's one plain text file.
+1. Open [iCloud-Photos-Zip-Workflow.ps1](https://github.com/timboneesono/icloud-photos-zip-workflow/blob/main/iCloud-Photos-Zip-Workflow.ps1) and click the download icon (**Download raw file**) at the top right of the code. Save it to your Downloads folder. Have a read of it first: it's one plain text file.
 2. Open PowerShell from the Start menu. You don't need to run it as administrator.
 3. Paste these lines and press Enter:
 
