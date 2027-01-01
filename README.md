@@ -1,6 +1,6 @@
 # iCloud Photos Zip Workflow
 
-Downloading several photos from iCloud.com gives you a zip file. This small Windows script unpacks it for you.
+Downloading several photos/videos from iCloud.com gives you a zip file. This small Windows script unpacks it for you, offers a basic naming convention (or leave blank for original names) and bins the .zip automatically. Basically takes a tedious 10 step process down to 2-3 steps.
 
 1. Download your photos from [icloud.com/photos](https://www.icloud.com/photos) as usual.
 2. A popup appears when the zip finishes. Type a name, such as `Holiday`, or leave it blank to keep the original names.
