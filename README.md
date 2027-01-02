@@ -6,7 +6,7 @@ Downloading several photos/videos from iCloud.com gives you a zip file. This sma
 2. A popup appears when the zip finishes. Type a name, such as `Holiday`, or leave it blank to keep the original names.
 3. The files unpack into the folder you downloaded to, as Holiday1, Holiday2, Holiday3 and so on.
 4. The zip goes to the Recycle Bin.
-Key: icloud automatically downscales/downsizes your content unless you click the three dots - More Download Options - Highest Resolution. Let the zip download, wait a few seconds then the options pop up.
+5. Key: icloud automatically downscales/downsizes your content unless you click the three dots - More Download Options - Highest Resolution. Let the zip download, wait a few seconds then the options pop up.
 
 It works with any browser, and with any zip that contains only photos and videos.
 
